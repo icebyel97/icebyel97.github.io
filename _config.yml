@@ -9,7 +9,7 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Iris Dong-Eun Kim"
+title                    : "Almost Unreachable"
 title_separator          : "-"
 name                     : &name "Iris Dong-Eun Kim"
 description              : &description "Iris Dong-Eun Kim's academic website"   # Update this with a general description of your site, this is the default if not overridden by a page
@@ -166,12 +166,6 @@ include:
   - _pages
   - files
 exclude:
-  # Sample content that ships with the template. Delete these five lines when you add your own entries.
-  - _posts
-  - _publications
-  - _talks
-  - _teaching
-  - _portfolio
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
